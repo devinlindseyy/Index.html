@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💌</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  font-family: sans-serif;
+  background: white;
+}
+
+img {
+  max-width: 95%;
+  height: auto;
+  margin: 10px 0;
+}
+
+#intro, #mickey, #letter {
+  display: none;
+}
+
+#intro {
+  display: block;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: black;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+  <h2>💌</h2>
+  <button onclick="openLetter()">Tap to Open</button>
+</div>
+
+<div id="mickey">
+  <img src="mickey.jpg" alt="Mickey">
+</div>
+
+<div id="letter">
+  <img src="page1.jpg">
+  <img src="page2.jpg">
+  <img src="page3.jpg">
+  <img src="page4.jpg">
+  <img src="page5.jpg">
+  <img src="page6.jpg">
+  <img src="page7.jpg">
+  <img src="page8.jpg">
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("intro").style.display = "none";
+  document.getElementById("mickey").style.display = "block";
+
+  setTimeout(() => {
+    document.getElementById("mickey").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+  }, 2500);
+}
+</script>
+
+</body>
+</html>
